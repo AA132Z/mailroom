@@ -25,3 +25,19 @@ tea-curious: 8
 
 These numbers were counted manually from subscribers.csv
 before writing the Python code..
+
+## Step 5 — The Subject-Line Rule (13.11)
+
+Rule: an issue must start with a `Subject: ...` line of 50 characters or fewer.
+
+Expected results:
+
+1. Empty Subject line — Fail.
+2. Subject with exactly 50 characters — Pass.
+3. Subject with exactly 51 characters — Fail.
+4. Issue with no Subject line — Fail.
+5. "The Steep Club opens Monday" — Pass.
+6. Subject with exactly 49 characters — Pass.
+
+These answers are mine, written before the tests and code.
+They must not be changed later to make tests pass.

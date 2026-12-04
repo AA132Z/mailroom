@@ -44,6 +44,14 @@ def first_monday_next_month(run_date: date) -> date:
     return day
 
 
+def subject_is_valid(issue: str) -> bool:
+    first_line = issue.split("\n")[0].strip()
+    if not first_line.startswith("Subject:"):
+        return False
+    subject = first_line.removeprefix("Subject:").strip()
+    return subject != "" and len(subject) <= 50
+
+
 def main() -> None:
     text = Path("data/subscribers.csv").read_text(encoding="utf-8")
     print("Total subscribers:", count_total(text))
