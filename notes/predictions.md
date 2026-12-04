@@ -13,4 +13,15 @@ Target audience: Tea enthusiasts and regular tea customers.
 3. AGENTS.md will contain the project instructions.
 4. CLAUDE.md will import AGENTS.md.
 5. Git will track the project from the beginning.
-6. A public GitHub repository will be created.
+6. A public GitHub repository will be created
+## Step 1 — Count Your Subscribers (13.8)
+
+Expected output of the subscriber-count command:
+
+Total subscribers: 24
+gift-buyers: 8
+daily-drinkers: 8
+tea-curious: 8
+
+These numbers were counted manually from subscribers.csv
+before writing the Python code..
